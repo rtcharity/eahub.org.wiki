@@ -1,5 +1,3 @@
-# Data Protection Policy
-
 ## Access roles  
 Access to the user database is given to team members based on what is minimally required for them to fulfill their roles.
 Roles and data access
